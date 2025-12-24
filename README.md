@@ -31,6 +31,7 @@ This repository documents my **Data Science learning journey** from the NPTEL co
 
 ## 📁 Repository Structure
 
+```
 My-NPTEL-DataScience-Journey/
 │
 ├── Week_1_Introduction/
@@ -45,6 +46,7 @@ My-NPTEL-DataScience-Journey/
 ├── Week_10_Unsupervised_Learning/
 ├── Week_11_Deep_Learning/
 └── Week_12_End_to_End_Project/
+```
 
 > Each folder contains **notes, code exercises, and mini-projects**.  
 
